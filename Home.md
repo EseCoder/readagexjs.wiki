@@ -50,7 +50,7 @@ builder
 The same as .some(array), except that there may be no characters at all, rather than at least one.
 
 ```typescript
-const digits = array["3", "7", "8"];
+const digits = ["3", "7", "8"];
 builder
     .maybeSome(digits);
 ```
