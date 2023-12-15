@@ -613,7 +613,7 @@ ___
 A RegExpr Object is returned by the getRegExpr() method of the builder.
 
 ```typescript
-regExpr = builder.getRegExpr();
+const regExpr = builder.getRegExpr();
 ```
 
 ### matches(string)
