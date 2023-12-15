@@ -634,8 +634,8 @@ Execute preg_match return matches
 
 ```typescript
 const regExp = builder
-    ->find("abc")
-    ->getRegExpr();
+    .find("abc")
+    .getRegExpr();
 
 const matches = regExp.findIn("abc");
 ```
