@@ -654,7 +654,7 @@ const regExp = builder
     .find("abc")
     .getRegExpr();
 
-const matches = regExp.replace("abcdef", (match) => `${parseInt(match) + 1}`);
+const matches = regExp.replace("abcdef", (match) => match.toUpperCase());
 
 // "ABCdef"
 ```
